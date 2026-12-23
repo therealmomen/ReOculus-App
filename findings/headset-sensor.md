@@ -52,7 +52,7 @@ Interface 0 also sends 64-byte reports by itself; they are not decoded. Interfac
 - Without an answer (no permission, another headset) stillness can stand in. MEASURED: a phone on a table turns at most 0.0005 rad in 1.5 s. ASSUMED: a head always moves more.
 
 ReOculus pauses what plays and goes dark a second after the headset comes off, and goes on when it is put back. After three minutes the screen may go off;
-for an hour, putting the headset on switches it on again. Tested with a made-up sensor on the S7, then found to work very well by the person wearing the real one.
+for an hour, putting the headset on switches it on again. Tested with a made-up sensor on the S7, then found to work very well by the person wearing the real one. **In a later test of 1.0.0 the same person found it did not work.** We have not looked for the cause.
 Whether Android lets the sensor be asked for that whole hour is not tested.
 
 ## Watching it on another headset

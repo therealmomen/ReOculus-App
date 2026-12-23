@@ -23,8 +23,8 @@ Works on Android 8.0 or newer with a gyroscope. On phones other than the S7 it s
 ## What it does
 
 - **Controller** with pointer, touchpad and all buttons. Without one, look at something and tap the headset's pad.
-- **Knows when you wear it.** Take the headset off and the video pauses; put it back on and it goes on. As far as we know, [how to ask the Gear VR's sensor](findings/headset-sensor.md) had not been published before.
-- **Browser** on the Firefox engine with uBlock Origin, other extensions, tabs, incognito tabs, bookmarks and a full keyboard in English and Arabic.
+- **Headset sensor (experimental).** Pausing when you take the headset off worked in one version and failed in a later test, so do not count on it. As far as we know, [how to ask the Gear VR's sensor](findings/headset-sensor.md) had not been published before.
+- **Browser** on the Firefox engine with tabs, extensions that you can add yourself (none are included), incognito tabs, bookmarks and a full keyboard in English and Arabic.
 - **YouTube in 360°**, and a dark **cinema** for ordinary videos.
 - **Movable, resizable windows** in five painted worlds, a small game, boxes to throw.
 - **VR apps:** opens the Cardboard apps on the phone, adds APK files, and has a small store of free ones.

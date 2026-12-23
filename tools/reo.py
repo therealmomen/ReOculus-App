@@ -283,7 +283,7 @@ def c_start(phone, a):
                 if '"error"' in line: print("!", json.loads(line)["error"])
             print("running, profile:", phone.order("profile")["name"])
             return
-    raise Trouble("the tuning app did not start. Unlock the phone, answer what it asks, and try again.\n" + phone.crash())
+    raise Trouble("the tuning app did not start. Unlock the phone, read and accept its first screen, answer what it asks, and try again.\n" + phone.crash())
 
 
 def c_stop(phone, a):

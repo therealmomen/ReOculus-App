@@ -94,7 +94,7 @@ Download `ReOculus-Tuner-….apk` from this repository's Releases page, compare 
 python3 tools/reo.py install path/to/that.apk
 ```
 
-Then:
+On its first start the app shows a page called "Before you start". Never accept it for me: ask me to read it and to decide. Then:
 
 ```
 python3 tools/reo.py start
