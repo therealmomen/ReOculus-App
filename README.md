@@ -58,6 +58,11 @@ writes a profile that you can send us, so that the next version knows your phone
 
 Help is welcome, above all profiles of other phones and readings from other headsets. Please say what was measured and what was guessed.
 
+## Contributors
+
+- [therealmomen](https://github.com/therealmomen): idea, direction, and testing in the headset
+- [Claude](https://github.com/claude), an AI model by Anthropic: code, measurements and texts, through Claude Code
+
 ## Licence
 
 ReOculus is free to use, but closed source: [the terms](LICENSE). Parts by others are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
