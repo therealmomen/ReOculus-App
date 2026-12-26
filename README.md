@@ -11,8 +11,8 @@ From the [Releases page](../../releases):
 
 | File | For |
 |---|---|
-| **ReOculus-1.0.0-GalaxyS7.apk** | The app. Tuned for the Galaxy S7 with the Gear VR SM-R325 |
-| **ReOculus-Tuner-1.0.0.apk** | Only for [tuning another phone](docs/TUNING.md) |
+| **ReOculus-1.1.0-GalaxyS7.apk** | The app. Tuned for the Galaxy S7 with the Gear VR SM-R325 |
+| **ReOculus-Tuner-1.1.0.apk** | Only for [tuning another phone](docs/TUNING.md) |
 
 1. Open the file on the phone and allow the installation.
 2. Open ReOculus, then put the phone into the headset.
